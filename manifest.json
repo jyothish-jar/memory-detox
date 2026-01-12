@@ -1,0 +1,10 @@
+{
+  "name": "Memory Detox",
+  "id": "1589922576427081624",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": { "allowedDomains": ["none"] }
+}
